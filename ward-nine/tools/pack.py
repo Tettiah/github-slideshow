@@ -149,6 +149,8 @@ def main(src, dst):
         text = "%d %s" % (n, body)
         if len(text) > MAXLEN:
             sys.exit("line too long (%d): %s" % (len(text), text))
+        if "@" in body or "_" in body:
+            sys.exit("'@' (cancel line) / '_' (rubout) cannot be pasted: %s" % text)
         total += tokenized_size(body)
         out.append(text)
 

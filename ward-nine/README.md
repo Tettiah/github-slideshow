@@ -118,7 +118,7 @@ There is no good ending. The other one (three sedations) gets you carried down a
 | `EX(h)` | first-read flags for the stability cost of scenery handler *h*. `EX(29)` = first descent |
 
 Text tables (rooms, objects, verbs, scenery nouns, ambient lines, tape printouts) are `DATA` from
-line 9000. `@` in a tape line is replaced by the player's surname.
+line 9000. `#` at the end of a tape string is replaced by the player's surname.
 
 ## Rebuilding and testing
 
